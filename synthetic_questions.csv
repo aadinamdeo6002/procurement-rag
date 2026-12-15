@@ -1,0 +1,29 @@
+id,question,source,page,type
+s1,What is the maximum total L1 value allowed for a PBP to be considered valid?,gem_gtc.pdf,54,synthetic
+s2,"If a seller fails to meet the local content requirement and changes from Class‑I to Class‑II, what penalty can be imposed?",gem_gtc.pdf,9,synthetic
+s3,What do I need to do to be recognized as an OEM on GeM?,gem_gtc.pdf,3,synthetic
+s4,What is the minimum debarment period for a first offence?,gem_gtc.pdf,22,synthetic
+s5,What happens if two or more bidders submit identical lowest bid prices for goods?,gem_gtc.pdf,19,synthetic
+s6,What are some examples of misleading information that can be provided during registration on GeM?,gem_incident_policy.pdf,3,synthetic
+s7,"If a seller is found to have severe deviations, how long will they be disabled?",gem_incident_policy.pdf,10,synthetic
+s8,How long can a seller be disabled after a first or second deviation within 90 days?,gem_incident_policy.pdf,11,synthetic
+s9,What happens to a seller who hasn’t performed any activity for more than 90 days after registration?,gem_incident_policy.pdf,12,synthetic
+s10,How long should surety bonds be retained after they are executed?,gfr_2017.pdf,140,synthetic
+s11,What happens to late bids in an advertised tender enquiry?,gfr_2017.pdf,47,synthetic
+s12,Can records of expenditure on projects that are not completed be destroyed even if they are beyond the limitation period?,gfr_2017.pdf,131,synthetic
+s13,"If I drew an advance for my leave travel, how many days after the due date can I submit the claim?",gfr_2017.pdf,94,synthetic
+s14,What is the procurement value threshold above which a purchase committee member must not report directly to another member?,gfr_2017.pdf,52,synthetic
+s15,How much can a bidder’s net worth erode over the last three years?,manual_goods.pdf,228,synthetic
+s16,How many working days does a procuring authority have to review an indent after it is received?,manual_goods.pdf,56,synthetic
+s17,What percentage of the bid value must be taken as a security deposit from a successful bidder during an auction?,manual_goods.pdf,200,synthetic
+s18,How should a bank guarantee be verified before it is accepted?,manual_goods.pdf,130,synthetic
+s19,How long can a company be debarred from participating in government tenders after a show‑cause notice?,manual_services_2025.pdf,278,synthetic
+s20,Will interest be payable on money awarded by the arbitral tribunal?,manual_services_2025.pdf,207,synthetic
+s21,What approvals are required to exempt a tender from e‑procurement for national security or strategic reasons?,manual_services_2025.pdf,101,synthetic
+s22,"If a contract is worth more than INR 10 crore, when must the contractor submit local‑content certification and who must certify it?",manual_services_2025.pdf,36,synthetic
+s23,How much higher than the lowest bid can a Class‑I local supplier quote and still be eligible to match the price for the remaining 50 % of the order?,manual_services_2025.pdf,34,synthetic
+s24,"If the tender award details are sensitive, who must approve the decision not to publish them?",manual_works.pdf,106,synthetic
+s25,What happens if a bidder from an excluded country submits a tender?,manual_works.pdf,186,synthetic
+s26,What should the BOC write on the first page of a tender if there are no corrections noted?,manual_works.pdf,86,synthetic
+s27,Do Class‑II local suppliers get purchase preference in procurement?,manual_works.pdf,26,synthetic
+s28,How many Independent External Monitors can a Government of India organization appoint for the Integrity Pact?,manual_works.pdf,136,synthetic

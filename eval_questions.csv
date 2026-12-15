@@ -1,0 +1,17 @@
+id,question,source,page,type
+1,What is the time limit for making a complaint to the competent authority?,manual_goods.pdf,274,direct
+2,When can a seller be suspended on GeM?,gem_incident_policy.pdf,10,direct
+3,What is the limit for purchase of goods without quotation?,gfr_2017.pdf,44,exact_term
+4,How do buyers use custom bid to perform malpractices?,none,0,unanswerable
+5,What happens when a buyer has 3 contracts due for payment for more than 30days post scheduled payment time (CRAC + 10) at consignee level?,gem_incident_policy.pdf,13,direct
+6,What is a Contract?,manual_goods.pdf,260,exact_term
+7,What is the GST rate on laptops bought through GeM?,none,0,unanswerable
+8,Should a Laate Bid be considered?,gfr_2017.pdf,54,direct
+9,What is the procurement limit for administrative Ministries/Departments to notify/update their procurement projections every year?,manual_services_2025.pdf,38,direct
+10,"Through which procurement can Small purchases (upto Rs 50,000) be made directly without soliciting formal bids?",manual_services_2025.pdf,99,direct
+11,How many sellers were registered on GeM in 2025?,none,0,unanswerable
+12,What is the penalty if bidders secretly coordinate their bids?,manual_works.pdf,206,paraphrase
+13,GFR rule 149 allows direct on-line purchases on GeM up to?,gem_gtc.pdf,15,exact_term
+14,The amount limit on Push Button Procurement (PBP) is?,gem_gtc.pdf,52,direct
+15,When can the system cancel a PBP Notice?,gem_gtc.pdf,54,direct
+16,What is a custom bid on GeM?,gem_custom_bid.pdf,3-6,direct
