@@ -2,7 +2,7 @@
 
 Ask questions about Indian public procurement rules and get answers with page-level citations.
 
-**Live demo:** LINK
+**Live demo:** https://procurement-rag-svuvmiej4f2yrbvbtodsga.streamlit.app/
 
 Covers 7 public documents (~1,800 chunks): General Financial Rules 2017, the Manuals for Procurement of Goods, Works and Non-Consultancy Services, and GeM's General Terms and Conditions, Incident Management Policy and custom bid guide.
 
